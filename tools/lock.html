@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Presentasi</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"Jost";src:url("{{FONT}}") format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--ink:#1f2937;--soft:#4b5667;--page:#f6f7f9;--card:#fff;--edge:#1f2937;--bolt:#ffc93c;--mon:#6241cf;--bad:#c0322b}
+:root[data-theme=dark]{color-scheme:dark;--ink:#e2e6ec;--soft:#aab4c2;--page:#151a21;--card:#1f2630;--edge:#76849a;--bolt:#f0c04a;--mon:#a896f2;--bad:#ff8f86}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:var(--page);color:var(--ink);font:18px/1.35 "Jost","Avenir Next","Trebuchet MS",sans-serif}
+main{width:100%;max-width:400px}
+.wait main{visibility:hidden}
+svg{width:56px;height:56px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;display:block;margin-left:-8px}
+h1{font-size:36px;line-height:1.08;font-weight:600;letter-spacing:-.02em;margin:18px 0 26px}
+label{display:block;font-weight:600;margin-bottom:8px}
+input,button{font:inherit;color:inherit;width:100%;height:54px;border:2px solid var(--edge);border-radius:10px;padding:0 16px}
+input{background:var(--card);font-size:20px}
+input[aria-invalid=true]{border-color:var(--bad)}
+button{margin-top:14px;background:var(--bolt);color:#1f2937;font-weight:600;cursor:pointer;transition:transform .12s ease-out}
+button:active{transform:scale(.98)}
+button:disabled{opacity:.65;cursor:default}
+:focus-visible{outline:3px solid var(--mon);outline-offset:2px}
+#msg{min-height:50px;margin:12px 0 0;color:var(--bad);font-weight:500}
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+<script>
+(function () {
+  var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.dataset.theme = t === "dark" || t === "light" ? t : matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light";
+})();
+</script>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 28h40v30H12zM20 28v-8a12 12 0 0 1 24 0v8M32 40v7"/></svg>
+  <h1>Halaman ini memakai password</h1>
+  <form id="form">
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required aria-describedby="msg">
+    <button id="open">Buka</button>
+    <p id="msg" role="alert"></p>
+  </form>
+  <noscript>Halaman ini perlu JavaScript.</noscript>
+</main>
+<script>
+(function () {
+  "use strict";
+  var C = {{CONFIG}};
+  var root = document.documentElement;
+  var form = document.getElementById("form"), pw = document.getElementById("pw"), btn = document.getElementById("open"), msg = document.getElementById("msg");
+  var SLOT = "unlock:" + C.salt;
+
+  function bytes(b64) { return Uint8Array.from(atob(b64), function (c) { return c.charCodeAt(0); }); }
+  function read() { try { return sessionStorage.getItem(SLOT); } catch (e) { return null; } }
+  function save(raw) { try { sessionStorage.setItem(SLOT, btoa(String.fromCharCode.apply(null, raw))); } catch (e) {} }
+  function forget() { try { sessionStorage.removeItem(SLOT); } catch (e) {} }
+
+  async function derive(text) {
+    var base = await crypto.subtle.importKey("raw", new TextEncoder().encode(text.normalize("NFC")), "PBKDF2", false, ["deriveBits"]);
+    return new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: bytes(C.salt), iterations: C.iterations }, base, 256));
+  }
+  async function load(name) {
+    var res = await fetch(C.files[name]);
+    if (!res.ok) throw new Error("load");
+    return new Uint8Array(await res.arrayBuffer());
+  }
+  // 12 byte pertama adalah IV, sisanya data terkunci. Kunci yang salah selalu gagal di sini.
+  async function decrypt(raw, name, data) {
+    var key = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+    return crypto.subtle.decrypt({ name: "AES-GCM", iv: data.subarray(0, 12), additionalData: new TextEncoder().encode(name) }, key, data.subarray(12));
+  }
+  async function show(raw) {
+    var data = await load("deck"), html;
+    try { html = new TextDecoder().decode(await decrypt(raw, "deck", data)); } catch (e) { throw new Error("key"); }
+    save(raw);
+    window.saveLocked = async function (name, filename) {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([await decrypt(raw, name, await load(name))], { type: "application/pdf" }));
+      a.download = filename;
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000);
+    };
+    document.open(); document.write(html); document.close();
+  }
+  function fail(e) {
+    var wrong = e.message === "key";
+    root.classList.remove("wait");
+    msg.textContent = wrong ? "Password salah. Coba lagi." : "Halaman gagal dimuat. Periksa internet, lalu coba lagi.";
+    if (wrong) pw.setAttribute("aria-invalid", "true");
+    btn.disabled = false; btn.textContent = "Buka";
+    pw.focus(); pw.select();
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    msg.textContent = ""; pw.removeAttribute("aria-invalid");
+    btn.disabled = true; btn.textContent = "Membuka...";
+    derive(pw.value).then(show).catch(fail);
+  });
+
+  var kept = read();
+  if (kept) {
+    root.classList.add("wait");
+    show(bytes(kept)).catch(function (e) {
+      if (e.message !== "key") return fail(e);
+      forget(); root.classList.remove("wait"); pw.focus();
+    });
+  } else pw.focus();
+})();
+</script>
+</body>
+</html>

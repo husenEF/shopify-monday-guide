@@ -18,7 +18,7 @@ Password tidak ada di repo ini. Build membacanya dari `~/.config/shopify-monday-
 | Tombol | Fungsi |
 |---|---|
 | Panah kiri dan kanan, atau geser | Pindah slide |
-| Huruf D | Detail, di slide 15 sampai 22 |
+| Huruf D | Detail, di slide 14 sampai 22 |
 | Huruf T | Mode terang dan gelap |
 | Huruf L | Ganti bahasa |
 | Huruf P | Putar atau jeda video di slide 6 |

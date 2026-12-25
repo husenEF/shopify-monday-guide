@@ -258,15 +258,15 @@
         <p class="fld"><small>Supplier</small>Rotan Layar</p></div>
       <div class="arr v"></div>
       <div class="two2">
-        <div class="node m"><p class="who1"><svg class="ic"><use href="#i-board"/></svg><b data-en="The team sees the supplier">Tim melihat supplier</b></p><p class="fld"><small>Supplier</small>Rotan Layar</p><p data-en="Filled in when an order arrives. It can be changed for one order only.">Terisi otomatis saat order masuk. Bisa diganti untuk satu order saja.</p></div>
-        <div class="node"><p class="who1"><svg class="ic"><use href="#i-lock"/></svg><b data-en="The buyer does not see it">Buyer tidak melihatnya</b></p><p data-en="The supplier name is internal and not shown in the store.">Nama supplier hanya untuk internal, tidak tampil di toko.</p></div>
+        <div class="node m"><p class="who1"><svg class="ic"><use href="#i-board"/></svg><b data-en="The team sees the supplier">Tim melihat supplier</b></p><p class="fld"><small>Supplier</small>Rotan Layar</p><p data-en="Filled in when an order arrives. It can be changed if the buyer or agent picks another supplier.">Terisi saat order masuk. Bisa diganti kalau buyer atau agent memilih supplier lain.</p></div>
+        <div class="node"><p class="who1"><svg class="ic"><use href="#i-lock"/></svg><b data-en="Not shown in the store">Tidak tampil di toko</b></p><p data-en="Store visitors do not see the supplier name. A buyer who chose the supplier already knows.">Pengunjung toko tidak melihat nama supplier. Buyer yang memilih supplier sendiri sudah tahu.</p></div>
       </div>
     </div>
-    <div class="confirm">
-      <p class="tag" data-en="To confirm">Perlu dikonfirmasi</p>
+    <div class="confirm told12">
+      <i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i>
       <ul>
-        <li><svg class="ic"><use href="#i-ask"/></svg><span data-en="Does one product always come from the same supplier?">Satu produk selalu dari supplier yang sama?</span></li>
-        <li><svg class="ic"><use href="#i-ask"/></svg><span data-en="Is the agent chosen per order or per supplier?">Agent dipilih per order atau per supplier?</span></li>
+        <li><svg class="ic yes"><use href="#i-yes"/></svg><span data-en="One product comes from the same supplier, because work is per project">Satu produk dari supplier yang sama, karena kerjanya per proyek</span></li>
+        <li><svg class="ic yes"><use href="#i-yes"/></svg><span data-en="The buyer or the Indonesia team chooses the supplier and agent">Supplier dan agent dipilih buyer atau tim Indonesia</span></li>
       </ul>
     </div>
     <p class="free"><span class="tag" data-en="Design, not built yet">Rancangan, belum dibuat</span> <span data-en="The supplier name is a sample.">Nama supplier adalah contoh.</span></p>
@@ -289,45 +289,81 @@
 
 <!-- 14 -->
 <section class="slide">
-  <header class="head"><h2 data-en="Monthly subscription costs">Biaya langganan tiap bulan</h2></header>
+  <header class="head"><h2 data-en="Subscription costs: monthly or yearly">Biaya langganan: bulanan atau tahunan</h2><button class="more" type="button">Detail</button></header>
   <div class="body sp">
-    <div class="bill">
-      <div class="node s"><svg class="ic"><use href="#i-store"/></svg><div><h3>Shopify Grow</h3><strong>Rp1.050.000</strong><p data-en="per month, paid yearly. Price for Indonesia.">per bulan, dibayar tahunan. Harga untuk Indonesia.</p></div></div>
-      <div class="node m"><svg class="ic"><use href="#i-board"/></svg><div><h3 data-en="monday.com, 3 people">monday.com, 3 orang</h3><strong>USD 36 <small>Standard</small></strong><strong>USD 57 <small>Pro</small></strong><p data-en="per month, paid yearly">per bulan, dibayar tahunan</p></div></div>
+    <div class="node s shopbill"><svg class="ic"><use href="#i-store"/></svg><div><h3>Shopify Grow</h3><p data-en="The same for every team size">Sama untuk semua ukuran tim</p></div><div class="pay"><span data-en="Monthly">Bulanan</span><strong>Rp1.150.000</strong><small data-en="per month">per bulan</small></div><div class="pay"><span data-en="Yearly">Tahunan</span><strong>Rp1.050.000</strong><small data-en="per month">per bulan</small></div><div class=""><span data-en="Paid up front">Bayar di muka</span><strong>Rp12.600.000</strong><small data-en="12 months">12 bulan</small></div><div class="save"><span data-en="Saved">Hemat</span><strong>Rp1.200.000</strong><small data-en="a year">setahun</small></div></div>
+    <div class="plans">
+      <div class="node m">
+        <h3>monday.com Standard (USD)</h3>
+        <ul><li><svg class="ic"><use href="#i-user"/></svg><span data-en="Outside guests, such as suppliers: every 4 guests use 1 seat">Tamu luar, misalnya supplier: tiap 4 tamu memakai 1 akun</span></li><li><svg class="ic"><use href="#i-no"/></svg><span data-en="Cannot hide columns">Tidak bisa menyembunyikan kolom</span></li></ul>
+        <table class="seats">
+          <thead><tr><th data-en="People">Orang</th><th><span data-en="Package">Paket</span><small class="only-m" data-en="seats">akun</small></th><th><span data-en="Monthly">Bulanan</span><small data-en="per month">per bulan</small></th><th><span data-en="Yearly">Tahunan</span><small data-en="per month">per bulan</small></th><th><span data-en="Up front">Di muka</span><small data-en="12 months">12 bulan</small></th><th><span data-en="Saved">Hemat</span><small data-en="a year">setahun</small></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">3</th><td>3 <span class="unit" data-en="seats">akun</span></td><td class="pay">42</td><td class="pay">36</td><td>432</td><td class="save">72</td></tr>
+            <tr><th scope="row">4–5</th><td>5 <span class="unit" data-en="seats">akun</span></td><td class="pay">70</td><td class="pay">60</td><td>720</td><td class="save">120</td></tr>
+            <tr><th scope="row">6–10</th><td>10 <span class="unit" data-en="seats">akun</span></td><td class="pay">140</td><td class="pay">120</td><td data-en="1,440">1.440</td><td class="save">240</td></tr>
+            <tr><th scope="row">11–15</th><td>15 <span class="unit" data-en="seats">akun</span></td><td class="pay">210</td><td class="pay">180</td><td data-en="2,160">2.160</td><td class="save">360</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="node m">
+        <h3>monday.com Pro (USD)</h3>
+        <ul><li><svg class="ic"><use href="#i-user"/></svg><span data-en="Outside guests, such as suppliers: free, no limit">Tamu luar, misalnya supplier: gratis tanpa batas</span></li><li><svg class="ic"><use href="#i-lock"/></svg><span data-en="Can hide buyer and price from suppliers">Bisa menyembunyikan buyer dan harga dari supplier</span></li></ul>
+        <table class="seats">
+          <thead><tr><th data-en="People">Orang</th><th><span data-en="Package">Paket</span><small class="only-m" data-en="seats">akun</small></th><th><span data-en="Monthly">Bulanan</span><small data-en="per month">per bulan</small></th><th><span data-en="Yearly">Tahunan</span><small data-en="per month">per bulan</small></th><th><span data-en="Up front">Di muka</span><small data-en="12 months">12 bulan</small></th><th><span data-en="Saved">Hemat</span><small data-en="a year">setahun</small></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">3</th><td>3 <span class="unit" data-en="seats">akun</span></td><td class="pay">72</td><td class="pay">57</td><td>684</td><td class="save">180</td></tr>
+            <tr><th scope="row">4–5</th><td>5 <span class="unit" data-en="seats">akun</span></td><td class="pay">120</td><td class="pay">95</td><td data-en="1,140">1.140</td><td class="save">300</td></tr>
+            <tr><th scope="row">6–10</th><td>10 <span class="unit" data-en="seats">akun</span></td><td class="pay">240</td><td class="pay">190</td><td data-en="2,280">2.280</td><td class="save">600</td></tr>
+            <tr><th scope="row">11–15</th><td>15 <span class="unit" data-en="seats">akun</span></td><td class="pay">360</td><td class="pay">285</td><td data-en="3,420">3.420</td><td class="save">900</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
-    <div class="extra ex3">
-      <h3 data-en="Also to consider">Yang juga perlu dihitung</h3>
-      <ul>
-        <li><svg class="ic"><use href="#i-lock"/></svg><b data-en="Standard or Pro?">Standard atau Pro?</b><span data-en="The QC column lock may need Pro. We will confirm before you choose.">Kunci kolom QC mungkin perlu Pro. Kami pastikan sebelum Anda memilih.</span></li>
-        <li><svg class="ic"><use href="#i-card"/></svg><b data-en="Payments">Pembayaran</b><span data-en="The payment provider charges its own rate per transaction.">Penyedia pembayaran punya tarif sendiri per transaksi.</span></li>
-        <li><svg class="ic"><use href="#i-hand"/></svg><b data-en="Set-up work">Pembuatan</b><span data-en="Quoted separately, based on the first version.">Dihitung terpisah, sesuai isi versi pertama.</span></li>
-      </ul>
-    </div>
+    <div class="total"><b data-en="Total = Shopify + one monday.com package. Example: 3 people, Standard:">Total = Shopify + satu paket monday.com. Contoh 3 orang, Standard:</b>
+      <span data-en="Monthly: Rp1.150.000 + USD 42 every month">Bulanan: Rp1.150.000 + USD 42 tiap bulan</span>
+      <span data-en="Yearly: Rp12.600.000 + USD 432 in one payment">Tahunan: Rp12.600.000 + USD 432 sekali bayar</span></div>
   </div>
-  <p class="src" data-en="Checked 24 Dec 2026, may change. monday.com prices exclude tax. Sources: shopify.com/id/pricing, monday.com/pricing">Dicek 24 Des 2026, bisa berubah. Harga monday.com belum termasuk pajak. Sumber: shopify.com/id/pricing, monday.com/pricing</p>
+  <p class="src" data-en="Checked 25 Dec 2026, may change. Shopify price for Indonesia. monday.com prices exclude tax and include the discount offered now. Sources: shopify.com/id/pricing, monday.com/pricing, support.monday.com">Dicek 25 Des 2026, bisa berubah. Harga Shopify untuk Indonesia. Harga monday.com belum termasuk pajak, sudah termasuk potongan yang berlaku sekarang. Sumber: shopify.com/id/pricing, monday.com/pricing, support.monday.com</p>
+  <div class="detail" hidden>
+    <h4 data-en="Monthly or yearly?">Bulanan atau tahunan?</h4>
+    <table class="lab">
+      <tr><td data-en="Monthly">Bulanan</td><td data-en="Costs more, but you only pay for one month at a time.">Lebih mahal, tapi Anda hanya membayar satu bulan setiap kali.</td></tr>
+      <tr><td data-en="Yearly">Tahunan</td><td data-en="Costs less, but 12 months are paid at once, up front.">Lebih murah, tapi 12 bulan dibayar sekaligus di muka.</td></tr>
+      <tr><td data-en="If you stop">Kalau berhenti</td><td data-en="monday.com gives part of a yearly payment back only within the first 30 days. Shopify plan charges are generally not refunded.">monday.com mengembalikan sebagian uang tahunan hanya dalam 30 hari pertama. Shopify umumnya tidak mengembalikan uang paket.</td></tr>
+    </table>
+    <h4 data-en="Also to consider">Yang juga perlu dihitung</h4>
+    <table class="lab">
+      <tr><td data-en="Standard or Pro?">Standard atau Pro?</td><td data-en="Locking the QC column also needs Pro.">Mengunci kolom QC juga perlu Pro.</td></tr>
+      <tr><td data-en="Packages">Paket</td><td data-en="monday.com is sold in packages: 6 people buy the 10-seat package. After 15 seats, the next package is 20 seats and has an extra fee.">monday.com dijual per paket: 6 orang membeli paket 10 akun. Setelah 15 akun, paket berikutnya 20 akun dan ada biaya tambahan.</td></tr>
+      <tr><td data-en="Bank transfer">Transfer bank</td><td data-en="Shopify charges no transaction fee. Bank fees still apply.">Shopify tidak memungut biaya transaksi. Biaya bank tetap ada.</td></tr>
+      <tr><td data-en="Set-up work">Pembuatan</td><td data-en="Quoted separately, based on the first version.">Dihitung terpisah, sesuai isi versi pertama.</td></tr>
+    </table>
+  </div>
   <span class="num"></span>
 </section>
 
 <!-- 15 -->
 <section class="slide">
-  <header class="head"><h2 data-en="The 5 answers we need most">5 jawaban yang paling kami butuhkan</h2><button class="more" type="button">Detail</button></header>
+  <header class="head"><h2 data-en="Your 5 main answers">5 jawaban utama dari Anda</h2><button class="more" type="button">Detail</button></header>
   <div class="body sp">
     <ol class="prio">
-      <li><i class="n">1</i><svg class="ic"><use href="#i-card"/></svg><p><b data-en="Payment">Pembayaran</b><span data-en="How does the buyer pay: in full, deposit then balance, or bank transfer?">Bagaimana buyer membayar: penuh di awal, DP lalu pelunasan, atau transfer?</span></p></li>
-      <li><i class="n">2</i><svg class="ic"><use href="#i-flow"/></svg><p><b data-en="Splitting orders">Pembagian order</b><span data-en="Can one order be split across several suppliers or several containers?">Bisakah satu order dibagi ke beberapa supplier atau beberapa container?</span></p></li>
-      <li><i class="n">3</i><svg class="ic"><use href="#i-test"/></svg><p><b data-en="QC">QC</b><span data-en="Who does QC (your own team, an agent or an outside party), and what happens when goods fail?">Siapa yang melakukan QC (tim sendiri, agent, atau pihak luar), dan apa yang terjadi kalau barang gagal?</span></p></li>
-      <li><i class="n">4</i><svg class="ic"><use href="#i-lock"/></svg><p><b data-en="Access">Akses</b><span data-en="Who needs access, how many people, and what may they see?">Siapa saja yang perlu akses, berapa orang, dan apa yang boleh mereka lihat?</span></p></li>
-      <li><i class="n">5</i><svg class="ic"><use href="#i-clock"/></svg><p><b data-en="Volume and timing">Jumlah dan waktu</b><span data-en="How many orders a month, and how many items per order? When do you want to start using it?">Berapa order per bulan, dan berapa barang per order? Kapan Anda ingin mulai memakainya?</span></p></li>
+      <li><i class="n">1</i><svg class="ic"><use href="#i-card"/></svg><div class="said"><p class="top"><b data-en="Payment">Pembayaran</b><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i></p><p class="ans" data-en="Deposit first, by direct bank transfer">DP dulu, lewat transfer bank langsung</p></div><div class="then"><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="You can start without cards. The office records the money received.">Bisa mulai tanpa pembayaran kartu. Kantor mencatat uang yang masuk.</span></p></div></li>
+      <li><i class="n">2</i><svg class="ic"><use href="#i-flow"/></svg><div class="said"><p class="top"><b data-en="Splitting orders">Pembagian order</b><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i></p><p class="ans" data-en="Yes, several suppliers and containers">Ya, ke beberapa supplier dan container</p></div><div class="then"><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Each product gets its own line inside the order, as on slide 11.">Tiap barang punya baris sendiri di dalam order, seperti di slide 11.</span></p></div></li>
+      <li><i class="n">3</i><svg class="ic"><use href="#i-test"/></svg><div class="said"><p class="top"><b>QC</b><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i></p><p class="ans" data-en="Producer’s QC and internal team, remote and at the factory">QC produsen dan tim internal, jarak jauh dan di pabrik</p></div><div class="then"><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Both sides can record QC results. If goods fail: slide 18.">Kedua pihak bisa mengisi hasil QC. Kalau barang gagal: slide 18.</span></p></div></li>
+      <li><i class="n">4</i><svg class="ic"><use href="#i-lock"/></svg><div class="said"><p class="top"><b data-en="Access">Akses</b><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i></p><p class="ans" data-en="As needed for each role">Sesuai kebutuhan tiap peran</p></div><div class="then"><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Access is set per role. Details on slide 17.">Akses diatur per peran. Rinciannya di slide 17.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="People in each role?">Berapa orang di tiap peran?</p></div></div></li>
+      <li><i class="n">5</i><svg class="ic"><use href="#i-clock"/></svg><div class="said"><p class="top"><b data-en="Volume and timing">Jumlah dan waktu</b><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i></p><p class="ans" data-en="Not fixed, but orders every month">Tidak tetap, tapi ada order tiap bulan</p></div><div class="then"><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Prepared for quiet and busy months.">Disiapkan untuk bulan sepi dan ramai.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="Volume, order size, start date?">Kisaran order, isi per order, dan tanggal mulai?</p></div></div></li>
     </ol>
   </div>
+  <p class="src" data-en="Lines with an arrow are our proposal for the system. Not all of it is built yet.">Baris dengan panah adalah usulan kami untuk sistemnya, belum semuanya dibuat.</p>
   <div class="detail" hidden>
-    <h4 data-en="Why we ask">Kenapa kami tanya</h4>
+    <h4 data-en="What it means in the system">Artinya di sistem</h4>
     <table class="lab">
-      <tr><td data-en="Payment">Pembayaran</td><td data-en="The way of paying decides how checkout works and when production may start.">Cara bayar menentukan bentuk checkout dan kapan produksi boleh mulai.</td></tr>
-      <tr><td data-en="Splitting orders">Pembagian order</td><td data-en="This decides whether one order is one row on the board, or one row per product.">Ini menentukan apakah satu order cukup satu baris di papan, atau perlu satu baris per barang.</td></tr>
-      <tr><td data-en="QC">QC</td><td data-en="So only the right people can set the QC result, and the step after a failure is clear.">Supaya hanya orang yang tepat bisa mengisi hasil QC, dan langkah setelah gagal sudah jelas.</td></tr>
-      <tr><td data-en="Access">Akses</td><td data-en="The number of people affects the subscription cost. Access limits affect how the board is set up.">Jumlah orang memengaruhi biaya langganan. Batas akses memengaruhi susunan papan.</td></tr>
-      <tr><td data-en="Volume and timing">Jumlah dan waktu</td><td data-en="The number of orders decides how big the system must be. The start date decides what goes into the first version.">Jumlah order menentukan seberapa besar sistemnya. Tanggal mulai menentukan apa yang masuk versi pertama.</td></tr>
+      <tr><td data-en="Payment">Pembayaran</td><td data-en="The buyer sends the deposit to your bank account. The office marks it in the system, then production can start. The size of the deposit is on slide 16.">Buyer mengirim DP ke rekening Anda. Kantor menandainya di sistem, lalu produksi bisa mulai. Besar DP ada di slide 16.</td></tr>
+      <tr><td data-en="Splitting orders">Pembagian order</td><td data-en="In the demo, one order is still one row. To split an order, each product needs its own supplier and container.">Di demo, satu order masih satu baris. Supaya satu order bisa dibagi, tiap barang perlu supplier dan container sendiri.</td></tr>
+      <tr><td>QC</td><td data-en="The producer and the internal team both check, so the board records who entered the result.">Produsen dan tim internal sama-sama memeriksa, jadi papan mencatat siapa yang mengisi hasilnya.</td></tr>
+      <tr><td data-en="Access">Akses</td><td data-en="The number of people affects the subscription cost on slide 14.">Jumlah orang memengaruhi biaya langganan di slide 14.</td></tr>
+      <tr><td data-en="Volume and timing">Jumlah dan waktu</td><td data-en="A rough number of orders decides how big the system must be. The start date decides what goes into the first version.">Kisaran jumlah order menentukan seberapa besar sistemnya. Tanggal mulai menentukan apa yang masuk versi pertama.</td></tr>
     </table>
   </div>
   <span class="num"></span>
@@ -335,27 +371,28 @@
 
 <!-- 16 -->
 <section class="slide">
-  <header class="head"><h2 data-en="Still open: orders and payment">Belum jelas: order dan pembayaran</h2><button class="more" type="button">Detail</button></header>
+  <header class="head"><h2 data-en="Your answers: orders and payment">Jawaban Anda: order dan pembayaran</h2><button class="more" type="button">Detail</button></header>
   <div class="body sp">
     <ol class="trail"><li class="on"><svg class="ic"><use href="#i-cart"/></svg><b>Buyer</b></li><li><svg class="ic"><use href="#i-user"/></svg><b>Supplier/Agent</b></li><li><svg class="ic"><use href="#i-chair"/></svg><b>Produksi</b></li><li><svg class="ic"><use href="#i-test"/></svg><b>QC</b></li><li><svg class="ic"><use href="#i-truck"/></svg><b>Shipment</b></li><li><svg class="ic"><use href="#i-yes"/></svg><b>Shipped</b></li></ol>
-    <ul class="eight x3">
-      <li class="s"><svg class="ic"><use href="#i-card"/></svg><b data-en="Price">Harga</b><p data-en="Fixed prices in the store, or negotiated per buyer?">Harga tetap di toko, atau dinego per buyer?</p></li>
-      <li class="s"><svg class="ic"><use href="#i-chair"/></svg><b data-en="Minimum order">Minimum order</b><p data-en="Is there a minimum? Per product, or per order?">Ada batasnya? Per produk, atau per order?</p></li>
-      <li class="s"><svg class="ic"><use href="#i-hand"/></svg><b data-en="Deposit">DP</b><p data-en="If there is a deposit: what percentage, and when is the balance due?">Kalau pakai DP: berapa persen, dan kapan pelunasannya?</p></li>
-      <li class="s"><svg class="ic"><use href="#i-globe"/></svg><b data-en="Currency and company">Mata uang dan badan usaha</b><p data-en="Which currency? In which country is the company registered?">Mata uang apa? Badan usaha terdaftar di negara mana?</p></li>
-      <li class="s"><svg class="ic"><use href="#i-chat"/></svg><b data-en="Orders outside the store">Order di luar toko</b><p data-en="Orders by WhatsApp or email: who enters them?">Order lewat WhatsApp atau email: siapa yang memasukkannya?</p></li>
-      <li class="s"><svg class="ic"><use href="#i-pen"/></svg><b data-en="Change or cancel">Ubah atau batal</b><p data-en="Until which stage may the buyer change or cancel the order?">Sampai tahap mana buyer boleh mengubah atau membatalkan order?</p></li>
+    <ul class="eight told x3">
+      <li class="s"><svg class="ic"><use href="#i-card"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Price">Harga</b><p class="ans" data-en="Negotiated per buyer">Dinego per buyer</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="The office creates the order at the agreed price.">Kantor membuat order dengan harga yang disepakati.</span></p></li>
+      <li class="s"><svg class="ic"><use href="#i-chair"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b>Minimum order</b><p class="ans" data-en="Yes, there is a minimum">Ya, ada minimum</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Checked before the order is created.">Diperiksa sebelum order dibuat.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="How much? Per product, or per order?">Berapa? Per produk, atau per order?</p></div></li>
+      <li class="s"><svg class="ic"><use href="#i-hand"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Deposit">DP</b><p class="ans" data-en="30% or 50%">30% atau 50%</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Deposit and balance go on the board.">DP dan pelunasan dicatat di papan.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="When 30% or 50%? When is the balance due?">Kapan 30% atau 50%? Kapan lunas?</p></div></li>
+      <li class="s"><svg class="ic"><use href="#i-globe"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Currency">Mata uang</b><p class="ans" data-en="USD. EUR for a while before">USD. Dulu sempat EUR</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Store prices are in USD.">Harga di toko memakai USD.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="Which country is the business in?">Badan usaha terdaftar di negara mana?</p></div></li>
+      <li class="s"><svg class="ic"><use href="#i-chat"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Outside orders">Order di luar toko</b><p class="ans" data-en="Entered into Shopify by hand">Dimasukkan ke Shopify dengan tangan</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Every order uses the same flow.">Semua order lewat alur yang sama.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="Who enters them?">Siapa yang memasukkannya?</p></div></li>
+      <li class="wait"><svg class="ic"><use href="#i-pen"/></svg><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><b data-en="Change or cancel">Ubah atau batal</b><p class="ans" data-en="Until which stage may the buyer change or cancel?">Sampai tahap mana buyer boleh mengubah atau membatalkan?</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="The limit is set before production starts.">Batasnya ditulis sebelum produksi mulai.</span></p></li>
     </ul>
   </div>
+  <p class="src" data-en="Lines with an arrow are our proposal for the system. Not all of it is built yet.">Baris dengan panah adalah usulan kami untuk sistemnya, belum semuanya dibuat.</p>
   <div class="detail" hidden>
-    <h4 data-en="Why we ask">Kenapa kami tanya</h4>
+    <h4 data-en="What it means in the system">Artinya di sistem</h4>
     <table class="lab">
-      <tr><td data-en="Price">Harga</td><td data-en="Negotiated prices need a different way to order than a normal checkout.">Harga nego perlu cara order yang berbeda dari checkout biasa.</td></tr>
-      <tr><td data-en="Minimum order">Minimum order</td><td data-en="So the store can stop orders that are too small before the buyer pays.">Supaya toko bisa menahan order yang terlalu kecil sebelum buyer membayar.</td></tr>
-      <tr><td data-en="Deposit">DP</td><td data-en="The balance needs a reminder, and can be a condition before the goods ship.">Pelunasan perlu pengingat, dan bisa menjadi syarat sebelum barang dikirim.</td></tr>
-      <tr><td data-en="Currency and company">Mata uang dan badan usaha</td><td data-en="These two things decide which payment providers can be used.">Dua hal ini menentukan penyedia pembayaran mana yang bisa dipakai.</td></tr>
-      <tr><td data-en="Orders outside the store">Order di luar toko</td><td data-en="So every order goes through the same flow and none is missed.">Supaya semua order masuk ke alur yang sama dan tidak ada yang tercecer.</td></tr>
-      <tr><td data-en="Change or cancel">Ubah atau batal</td><td data-en="Once the wood is cut, a change can cost money. The limit should be clear from the start.">Setelah kayu dipotong, perubahan bisa merugikan. Batasnya perlu jelas sejak awal.</td></tr>
+      <tr><td data-en="Price">Harga</td><td data-en="Shopify can create a draft order with a special price for one buyer. Once agreed, the draft becomes an order.">Shopify bisa membuat draf order dengan harga khusus untuk satu buyer. Setelah setuju, draf itu menjadi order.</td></tr>
+      <tr><td>Minimum order</td><td data-en="Once the number is clear, orders that are too small can be stopped early.">Setelah angkanya jelas, order yang terlalu kecil bisa ditahan lebih awal.</td></tr>
+      <tr><td data-en="Deposit">DP</td><td data-en="In Shopify, percentage deposits and partial payments are only available on the Shopify Plus plan. With Grow, we suggest recording the deposit and balance on the board, then marking the order as paid in Shopify once all the money is in.">Di Shopify, DP dalam persen dan pembayaran sebagian hanya ada di paket Shopify Plus. Dengan paket Grow, kami sarankan DP dan pelunasan dicatat di papan, lalu order ditandai lunas di Shopify setelah semua uang masuk.</td></tr>
+      <tr><td data-en="Currency">Mata uang</td><td data-en="Payment can be received in USD. The country of the business affects the Shopify plan price and later payment options.">Pembayaran bisa diterima dalam USD. Negara badan usaha memengaruhi harga paket Shopify dan pilihan pembayaran nanti.</td></tr>
+      <tr><td data-en="Outside orders">Order di luar toko</td><td data-en="An order from WhatsApp or email is created as a Shopify order, then reaches the board like any other. One person should be responsible.">Order dari WhatsApp atau email dibuat sebagai order Shopify, lalu masuk ke papan seperti order lain. Satu orang perlu bertanggung jawab.</td></tr>
+      <tr><td data-en="Change or cancel">Ubah atau batal</td><td data-en="Once the wood is cut, a change can cost money. That is why the limit should be clear from the start.">Setelah kayu dipotong, perubahan bisa merugikan. Karena itu batasnya perlu jelas sejak awal.</td></tr>
     </table>
   </div>
   <span class="num"></span>
@@ -363,31 +400,32 @@
 
 <!-- 17 -->
 <section class="slide">
-  <header class="head"><h2 data-en="Still open: suppliers and production">Belum jelas: supplier dan produksi</h2><button class="more" type="button">Detail</button></header>
+  <header class="head"><h2 data-en="Your answers: suppliers and production">Jawaban Anda: supplier dan produksi</h2><button class="more" type="button">Detail</button></header>
   <div class="body sp">
     <ol class="trail"><li><svg class="ic"><use href="#i-cart"/></svg><b>Buyer</b></li><li class="on"><svg class="ic"><use href="#i-user"/></svg><b>Supplier/Agent</b></li><li class="on"><svg class="ic"><use href="#i-chair"/></svg><b>Produksi</b></li><li><svg class="ic"><use href="#i-test"/></svg><b>QC</b></li><li><svg class="ic"><use href="#i-truck"/></svg><b>Shipment</b></li><li><svg class="ic"><use href="#i-yes"/></svg><b>Shipped</b></li></ol>
-    <ul class="eight ">
-      <li class="m"><svg class="ic"><use href="#i-user"/></svg><b data-en="Choosing a supplier">Memilih supplier</b><p data-en="Who chooses for each order? Automatic, or approved first?">Siapa yang memilih untuk tiap order? Otomatis, atau disetujui dulu?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-chair"/></svg><b data-en="Product">Produk</b><p data-en="Does one product always come from the same supplier?">Satu produk selalu dari supplier yang sama?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-hand"/></svg><b data-en="Agent">Agent</b><p data-en="Chosen per order, or per supplier?">Dipilih per order, atau per supplier?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-flow"/></svg><b data-en="Production stages">Tahap produksi</b><p data-en="Which stages need to be tracked?">Tahap apa saja yang perlu dipantau?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-chat"/></svg><b data-en="Supplier reports">Laporan supplier</b><p data-en="How do they report now, and how often?">Sekarang lewat apa, dan seberapa sering?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-pen"/></svg><b data-en="Updating the board">Mengisi kabar di papan</b><p data-en="Who does it: the office, the agent or the supplier?">Siapa yang mengisi: kantor, agent, atau supplier?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-lock"/></svg><b data-en="What suppliers see">Yang dilihat supplier</b><p data-en="May they see the buyer name, prices or other suppliers’ orders?">Bolehkah melihat nama buyer, harga, atau order supplier lain?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-sheet"/></svg><b data-en="Purchase price">Harga beli</b><p data-en="Who may see the supplier and the purchase price?">Siapa yang boleh melihat supplier dan harga belinya?</p></li>
+    <ul class="eight told x4">
+      <li class="m"><svg class="ic"><use href="#i-user"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b>Supplier</b><p class="ans" data-en="Chosen by the buyer, or the agent in Indonesia">Dipilih buyer, atau agent di Indonesia</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="The board records the chosen supplier.">Papan mencatat supplier yang dipilih.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-chair"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Product">Produk</b><p class="ans" data-en="Same supplier, work is per project">Supplier yang sama, kerja per proyek</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="The supplier is saved once on the product.">Supplier disimpan sekali di produk.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-hand"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b>Agent</b><p class="ans" data-en="From the buyer or the Indonesia team">Dari buyer atau tim Indonesia</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="The agent’s name is recorded on the order.">Nama agent dicatat di order.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-flow"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Production">Produksi</b><p class="ans" data-en="Handled by the supplier’s team, not urgent">Diurus tim supplier, belum mendesak</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="A simple status is enough.">Cukup status sederhana.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-chat"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Reports">Laporan</b><p class="ans" data-en="By hand, on WhatsApp">Manual, lewat WhatsApp</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Admin puts key news on the board.">Admin menulis kabar penting di papan.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-pen"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Board">Papan</b><p class="ans" data-en="Updated by admin, supplier and QA">Diisi admin, supplier, dan QA</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Many people, so access is set per role.">Banyak orang, jadi akses diatur per peran.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-lock"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Access">Akses</b><p class="ans" data-en="Suppliers may not see buyer or price">Supplier tidak boleh melihat buyer dan harga</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Both are hidden.">Keduanya disembunyikan.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="May they see other suppliers’ orders?">Order supplier lain boleh dilihat?</p></div></li>
+      <li class="wait"><svg class="ic"><use href="#i-sheet"/></svg><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><b data-en="Buying price">Harga beli</b><p class="ans" data-en="Who in the office may see it?">Siapa di kantor yang boleh melihatnya?</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Suppliers do not see prices.">Supplier tidak melihat harga.</span></p></li>
     </ul>
   </div>
+  <p class="src" data-en="Lines with an arrow are our proposal for the system. Not all of it is built yet.">Baris dengan panah adalah usulan kami untuk sistemnya, belum semuanya dibuat.</p>
   <div class="detail" hidden>
-    <h4 data-en="Why we ask">Kenapa kami tanya</h4>
+    <h4 data-en="What it means in the system">Artinya di sistem</h4>
     <table class="lab">
-      <tr><td data-en="Choosing a supplier">Memilih supplier</td><td data-en="This decides whether the supplier is filled in by itself or waits for approval.">Ini menentukan apakah supplier terisi sendiri atau menunggu persetujuan.</td></tr>
-      <tr><td data-en="Product">Produk</td><td data-en="If yes, the supplier only needs to be saved once on the product.">Kalau ya, supplier cukup disimpan sekali di produk.</td></tr>
-      <tr><td data-en="Agent">Agent</td><td data-en="So the agent is recorded in the right place on the board.">Supaya agent tercatat di tempat yang benar di papan.</td></tr>
-      <tr><td data-en="Production stages">Tahap produksi</td><td data-en="The stages on the board should match the way the workshop works.">Tahap di papan sebaiknya sama dengan cara kerja di bengkel.</td></tr>
-      <tr><td data-en="Supplier reports">Laporan supplier</td><td data-en="It is easier to follow an existing habit than to start a new one.">Lebih mudah mengikuti kebiasaan yang sudah ada daripada memulai cara baru.</td></tr>
-      <tr><td data-en="Updating the board">Mengisi kabar di papan</td><td data-en="Whoever updates it needs access, and a screen that is easy for them.">Orang yang mengisi perlu akses, dan tampilannya perlu mudah untuk mereka.</td></tr>
-      <tr><td data-en="What suppliers see">Yang dilihat supplier</td><td data-en="Data they may not see has to be kept apart from the start.">Data yang tidak boleh dilihat perlu dipisahkan sejak awal.</td></tr>
-      <tr><td data-en="Purchase price">Harga beli</td><td data-en="Purchase prices are usually for certain people only, so where they are kept matters.">Harga beli biasanya hanya untuk orang tertentu, jadi letaknya perlu dipilih dengan hati-hati.</td></tr>
+      <tr><td>Supplier</td><td data-en="The office saves the choice of the buyer or agent on the product, so the supplier is filled in when an order arrives.">Kantor menyimpan pilihan buyer atau agent di produk, jadi supplier terisi saat order masuk.</td></tr>
+      <tr><td data-en="Product">Produk</td><td data-en="This holds while work is per project. The supplier can still be changed for one order.">Berlaku selama kerjanya per proyek. Untuk satu order tertentu, supplier tetap bisa diganti.</td></tr>
+      <tr><td>Agent</td><td data-en="So it is clear who to contact for each order.">Dengan begitu jelas siapa yang dihubungi untuk tiap order.</td></tr>
+      <tr><td data-en="Production">Produksi</td><td data-en="Our suggestion: not started, in progress, finished. More detailed stages can be added later.">Usulan kami: belum mulai, dikerjakan, selesai. Tahap yang lebih rinci bisa ditambah nanti.</td></tr>
+      <tr><td data-en="Reports">Laporan</td><td data-en="Suppliers do not need to change their habit. Answer still needed, but not urgent: how often do they report?">Supplier tidak perlu mengubah kebiasaannya. Masih perlu jawaban, tapi tidak mendesak: seberapa sering mereka melapor?</td></tr>
+      <tr><td data-en="Board">Papan</td><td data-en="We read QA as the people who check the goods. We still need the number of people per role, see slide 15.">QA kami artikan sebagai orang yang memeriksa barang. Jumlah orang per peran masih kami perlukan, lihat slide 15.</td></tr>
+      <tr><td data-en="Access">Akses</td><td data-en="In monday.com, columns can be hidden from the Pro plan up. If other suppliers’ orders must be hidden too, each supplier needs a separate board.">Di monday.com, kolom bisa disembunyikan mulai dari paket Pro. Kalau order supplier lain juga tidak boleh dilihat, tiap supplier perlu papan sendiri.</td></tr>
+      <tr><td data-en="Buying price">Harga beli</td><td data-en="The purchase price is only opened to the names you choose.">Harga beli hanya dibuka untuk nama yang Anda tentukan.</td></tr>
     </table>
   </div>
   <span class="num"></span>
@@ -395,26 +433,28 @@
 
 <!-- 18 -->
 <section class="slide">
-  <header class="head"><h2 data-en="Still open: QC">Belum jelas: QC</h2><button class="more" type="button">Detail</button></header>
+  <header class="head"><h2 data-en="Your answers: QC">Jawaban Anda: QC</h2><button class="more" type="button">Detail</button></header>
   <div class="body sp">
     <ol class="trail"><li><svg class="ic"><use href="#i-cart"/></svg><b>Buyer</b></li><li><svg class="ic"><use href="#i-user"/></svg><b>Supplier/Agent</b></li><li><svg class="ic"><use href="#i-chair"/></svg><b>Produksi</b></li><li class="on"><svg class="ic"><use href="#i-test"/></svg><b>QC</b></li><li><svg class="ic"><use href="#i-truck"/></svg><b>Shipment</b></li><li><svg class="ic"><use href="#i-yes"/></svg><b>Shipped</b></li></ol>
     <div class="qcask">
-      <figure><ul class="four" role="img" aria-label="Empat kursi, tiga lolos dan satu gagal"><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic yes"><use href="#i-yes"/></svg></li><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic yes"><use href="#i-yes"/></svg></li><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic yes"><use href="#i-yes"/></svg></li><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic no"><use href="#i-no"/></svg></li></ul><figcaption data-en="Example: 1 of 4 chairs fails">Contoh: 1 dari 4 kursi gagal</figcaption></figure>
-    <ul class="eight x2">
-      <li class="m"><svg class="ic"><use href="#i-board"/></svg><b data-en="How it is checked">Cara memeriksa</b><p data-en="Checked per order, per product or per piece?">Dicek per order, per produk, atau per barang?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-no"/></svg><b data-en="If some pieces fail">Kalau sebagian gagal</b><p data-en="Repair, replace, or ship the good ones first?">Diperbaiki, diganti, atau yang lolos dikirim dulu?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-sheet"/></svg><b data-en="Evidence">Bukti</b><p data-en="Are photos or a QC report needed?">Perlu foto atau laporan QC?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-globe"/></svg><b data-en="For the buyer">Untuk buyer</b><p data-en="May the buyer see the QC result?">Bolehkah buyer melihat hasil QC?</p></li>
+      <figure><ul class="four" role="img" aria-label="Empat kursi, tiga lolos dan satu gagal"><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic yes"><use href="#i-yes"/></svg></li><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic yes"><use href="#i-yes"/></svg></li><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic yes"><use href="#i-yes"/></svg></li><li><img class="photo" src="img/kartini-dining-chair.jpg" alt=""><svg class="ic no"><use href="#i-no"/></svg></li></ul><figcaption><b data-en="Example: 1 of 4 chairs fails">Contoh: 1 dari 4 kursi gagal</b>
+        <ol class="fix"><li><i class="n">1</i><span data-en="Repair that chair first">Kursi itu diperbaiki dulu</span></li><li><i class="n">2</i><span data-en="Short on time? Use another chair, add documents">Waktunya mepet? Ganti kursi lain, tambah berkas</span></li></ol></figcaption></figure>
+    <ul class="eight told x2">
+      <li class="m"><svg class="ic"><use href="#i-board"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="How it is checked">Cara memeriksa</b><p class="ans" data-en="Per item, adjusted to the order and product">Per barang, disesuaikan dengan order dan produknya</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="A QC result is recorded for each item.">Hasil QC dicatat untuk tiap barang.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-no"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="If it fails">Kalau gagal</b><p class="ans" data-en="Repair first. If the order is short on time, replace it with another item">Diperbaiki dulu. Kalau order sudah mepet, ganti dengan item lain</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="A replacement only adds documents.">Penggantian cuma menambah berkas.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-sheet"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Proof">Bukti</b><p class="ans" data-en="Photos and text, collected into a report for the buyer">Foto dan teks, dikumpulkan jadi laporan untuk buyer</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Photos and notes are kept with the order.">Foto dan catatan disimpan di order.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-globe"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="For the buyer">Untuk buyer</b><p class="ans" data-en="Gets the QC report, then can send feedback">Menerima laporan QC, lalu bisa memberi masukan</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Feedback is recorded on the order.">Masukan dicatat di order.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="May goods ship before the buyer replies? How many days do they have?">Boleh kirim sebelum buyer membalas? Berapa hari batasnya?</p></div></li>
     </ul>
     </div>
   </div>
+  <p class="src" data-en="Lines with an arrow are our proposal for the system. Not all of it is built yet.">Baris dengan panah adalah usulan kami untuk sistemnya, belum semuanya dibuat.</p>
   <div class="detail" hidden>
-    <h4 data-en="Why we ask">Kenapa kami tanya</h4>
+    <h4 data-en="What it means in the system">Artinya di sistem</h4>
     <table class="lab">
-      <tr><td data-en="How it is checked">Cara memeriksa</td><td data-en="This decides how many QC results are recorded for one order.">Ini menentukan berapa hasil QC yang dicatat untuk satu order.</td></tr>
-      <tr><td data-en="If some pieces fail">Kalau sebagian gagal</td><td data-en="See the picture: 1 of 4 chairs fails. We need to know whether the other 3 wait.">Contohnya di gambar: 1 dari 4 kursi gagal. Kami perlu tahu apakah 3 kursi lain menunggu.</td></tr>
-      <tr><td data-en="Evidence">Bukti</td><td data-en="Photos need a place to be stored and an easy way to upload from a phone.">Foto perlu tempat penyimpanan dan cara mengunggah yang mudah dari HP.</td></tr>
-      <tr><td data-en="For the buyer">Untuk buyer</td><td data-en="If yes, the result must be written in words the buyer understands.">Kalau boleh, hasilnya perlu ditulis dengan bahasa yang mudah dipahami buyer.</td></tr>
+      <tr><td data-en="How it is checked">Cara memeriksa</td><td data-en="One order can have several QC results. What is checked can differ per product.">Satu order bisa punya beberapa hasil QC. Yang diperiksa bisa berbeda untuk tiap produk.</td></tr>
+      <tr><td data-en="If it fails">Kalau gagal</td><td data-en="See the picture: the failed chair is repaired first. If there is not enough time, another chair is used, and the board records the replacement and the extra documents.">Contohnya di gambar: kursi yang gagal diperbaiki dulu. Kalau waktunya tidak cukup, dipakai kursi lain, dan papan mencatat penggantian serta berkas tambahannya.</td></tr>
+      <tr><td data-en="Proof">Bukti</td><td data-en="Photos and text are collected in one place, so the report is easy to put together.">Foto dan teks dikumpulkan di satu tempat, supaya laporannya mudah disusun.</td></tr>
+      <tr><td data-en="For the buyer">Untuk buyer</td><td data-en="If goods must wait for a reply, a limit in days is needed so the ship is not missed.">Kalau barang harus menunggu balasan, batas hari diperlukan supaya kapal tidak terlewat.</td></tr>
     </table>
   </div>
   <span class="num"></span>
@@ -422,27 +462,28 @@
 
 <!-- 19 -->
 <section class="slide">
-  <header class="head"><h2 data-en="Still open: shipping and documents">Belum jelas: pengiriman dan dokumen</h2><button class="more" type="button">Detail</button></header>
+  <header class="head"><h2 data-en="Your answers: shipping and documents">Jawaban Anda: pengiriman dan dokumen</h2><button class="more" type="button">Detail</button></header>
   <div class="body sp">
     <ol class="trail"><li><svg class="ic"><use href="#i-cart"/></svg><b>Buyer</b></li><li><svg class="ic"><use href="#i-user"/></svg><b>Supplier/Agent</b></li><li><svg class="ic"><use href="#i-chair"/></svg><b>Produksi</b></li><li><svg class="ic"><use href="#i-test"/></svg><b>QC</b></li><li class="on"><svg class="ic"><use href="#i-truck"/></svg><b>Shipment</b></li><li class="on"><svg class="ic"><use href="#i-yes"/></svg><b>Shipped</b></li></ol>
-    <ul class="eight x3">
-      <li class="m"><svg class="ic"><use href="#i-truck"/></svg><b data-en="Forwarder">Forwarder</b><p data-en="Who chooses the forwarder?">Siapa yang memilih forwarder?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-pen"/></svg><b data-en="Shipping details">Data kapal</b><p data-en="Who fills in container, B/L, ETD and ETA?">Siapa yang mengisi container, B/L, ETD, dan ETA?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-flow"/></svg><b data-en="Several suppliers">Beberapa supplier</b><p data-en="Are the goods shipped together, or separately per supplier?">Barangnya dikirim bersama, atau terpisah tiap supplier?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-board"/></svg><b data-en="Container">Container</b><p data-en="May one container hold several orders?">Bolehkah satu container berisi beberapa order?</p></li>
-      <li class="m"><svg class="ic"><use href="#i-sheet"/></svg><b data-en="Export documents">Dokumen ekspor</b><p data-en="Which are required for the destination country?">Apa yang wajib untuk negara tujuan?</p><small data-en="Examples: invoice, packing list, B/L, timber legality documents">Contoh: invoice, packing list, B/L, dokumen legalitas kayu</small></li>
-      <li class="m"><svg class="ic"><use href="#i-mail"/></svg><b data-en="Buyer updates">Kabar ke buyer</b><p data-en="What does the buyer want to see? Do they look it up, or does the office tell them?">Info apa yang ingin dilihat buyer? Lihat sendiri, atau dikabari kantor?</p></li>
+    <ul class="eight told x3">
+      <li class="m"><svg class="ic"><use href="#i-truck"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b>Forwarder</b><p class="ans" data-en="Usually from the buyer">Biasanya dari buyer</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="The contact is requested when the order is created.">Kontaknya diminta saat order dibuat.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-pen"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Shipping details">Data kapal</b><p class="ans" data-en="Entered by admin, for now">Diisi admin, untuk sekarang</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Admin enters container, B/L, ETD and ETA on the board.">Admin mengisi container, B/L, ETD, dan ETA di papan.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-flow"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Several suppliers">Beberapa supplier</b><p class="ans" data-en="Mostly one supplier, but several must be possible">Kebanyakan satu supplier, tapi beberapa harus bisa</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="One line per product, so both work.">Satu baris per barang, jadi keduanya bisa.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-board"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b>Container</b><p class="ans" data-en="One container can hold several orders">Satu container bisa berisi beberapa order</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Container details are shared. There are more documents.">Data container dipakai bersama. Berkasnya jadi lebih banyak.</span></p></li>
+      <li class="m"><svg class="ic"><use href="#i-sheet"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="Export documents">Dokumen ekspor</b><p class="ans" data-en="They follow international rules">Mengikuti aturan internasional</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Each order has its own document list.">Tiap order punya daftar berkas sendiri.</span></p><div class="open"><i class="mark ask1"><svg class="ic"><use href="#i-ask"/></svg><span data-en="Answer still needed">Masih perlu jawaban</span></i><p data-en="Which documents for each destination country?">Dokumen apa untuk tiap negara tujuan?</p></div></li>
+      <li class="m"><svg class="ic"><use href="#i-mail"/></svg><i class="mark ok"><svg class="ic"><use href="#i-yes"/></svg><span data-en="Answered">Terjawab</span></i><b data-en="News to the buyer">Kabar ke buyer</b><p class="ans" data-en="By hand for now, on WhatsApp and email">Sekarang manual, lewat WhatsApp dan email</p><p class="mean"><svg class="ic"><use href="#i-right"/></svg><span data-en="Next step: in the Shopify store.">Langkah berikutnya: lewat toko Shopify.</span></p></li>
     </ul>
   </div>
+  <p class="src" data-en="Lines with an arrow are our proposal for the system. Not all of it is built yet.">Baris dengan panah adalah usulan kami untuk sistemnya, belum semuanya dibuat.</p>
   <div class="detail" hidden>
-    <h4 data-en="Why we ask">Kenapa kami tanya</h4>
+    <h4 data-en="What it means in the system">Artinya di sistem</h4>
     <table class="lab">
-      <tr><td data-en="Forwarder">Forwarder</td><td data-en="The choice of forwarder decides who sends the shipping news.">Pilihan forwarder menentukan siapa yang memberi kabar kapal.</td></tr>
-      <tr><td data-en="Shipping details">Data kapal</td><td data-en="B/L is the bill of lading, ETD the expected departure, ETA the expected arrival. One person should be responsible for them.">B/L adalah surat muatan kapal, ETD perkiraan berangkat, ETA perkiraan tiba. Satu orang perlu bertanggung jawab mengisinya.</td></tr>
-      <tr><td data-en="Several suppliers">Beberapa supplier</td><td data-en="If together, goods finished first have to wait for the rest.">Kalau bersama, barang yang selesai dulu harus menunggu yang lain.</td></tr>
-      <tr><td data-en="Container">Container</td><td data-en="If yes, one container’s details must show on several orders at once.">Kalau boleh, data satu container perlu tampil di beberapa order sekaligus.</td></tr>
-      <tr><td data-en="Export documents">Dokumen ekspor</td><td data-en="Rules differ per country. The examples on the slide are only examples, not a full list.">Aturannya berbeda per negara. Contoh di slide hanya contoh, bukan daftar lengkap.</td></tr>
-      <tr><td data-en="Buyer updates">Kabar ke buyer</td><td data-en="This decides whether the buyer needs a status page, or an email is enough.">Ini menentukan apakah buyer perlu halaman status, atau cukup email.</td></tr>
+      <tr><td>Forwarder</td><td data-en="The forwarder keeps sending news on WhatsApp or email. No new account needed.">Forwarder tetap memberi kabar lewat WhatsApp atau email. Tidak perlu akun baru.</td></tr>
+      <tr><td data-en="Shipping details">Data kapal</td><td data-en="B/L is the bill of lading, ETD the expected departure, ETA the expected arrival.">B/L adalah surat muatan kapal, ETD perkiraan berangkat, ETA perkiraan tiba.</td></tr>
+      <tr><td data-en="Several suppliers">Beberapa supplier</td><td data-en="The design is on slide 11. Orders with one supplier stay simple.">Rancangannya ada di slide 11. Order dengan satu supplier tetap sederhana.</td></tr>
+      <tr><td>Container</td><td data-en="One container’s details must show on every order inside it. One order can also be split across several containers.">Data satu container perlu tampil di semua order yang ada di dalamnya. Satu order juga bisa dibagi ke beberapa container.</td></tr>
+      <tr><td data-en="Export documents">Dokumen ekspor</td><td data-en="Examples: invoice, packing list, B/L, timber legality documents. These are only examples, not a full list.">Contoh berkas: invoice, packing list, B/L, dokumen legalitas kayu. Ini hanya contoh, bukan daftar lengkap.</td></tr>
+      <tr><td data-en="News to the buyer">Kabar ke buyer</td><td data-en="To start, the current way stays. After that, buyers can see their order news in the Shopify store.">Untuk mulai, cara sekarang tetap dipakai. Setelah itu buyer bisa melihat kabar ordernya di toko Shopify.</td></tr>
     </table>
   </div>
   <span class="num"></span>
@@ -457,8 +498,8 @@
       <li class="s"><svg class="ic"><use href="#i-chair"/></svg><b data-en="Product list">Daftar produk</b><p data-en="SKU, photo, size, weight, price, colour and material options.">SKU, foto, ukuran, berat, harga, pilihan warna dan bahan.</p></li>
       <li class="s"><svg class="ic"><use href="#i-cart"/></svg><b data-en="5 to 10 sample orders">5 sampai 10 contoh order</b><p data-en="Recent ones. Buyer names and contacts may be covered.">Order terakhir. Nama dan kontak buyer boleh ditutup.</p></li>
       <li class="s"><svg class="ic"><use href="#i-truck"/></svg><b data-en="Supplier list">Daftar supplier</b><p data-en="Names and towns.">Nama dan kotanya.</p></li>
-      <li class="s"><svg class="ic"><use href="#i-user"/></svg><b data-en="User list">Daftar pengguna</b><p data-en="Name, role, and what they may change.">Nama, peran, dan apa yang boleh diubah.</p></li>
-      <li class="s"><svg class="ic"><use href="#i-sheet"/></svg><b data-en="Sample export documents">Contoh dokumen ekspor</b><p data-en="The ones you use now.">Yang dipakai sekarang.</p></li>
+      <li class="s"><svg class="ic"><use href="#i-user"/></svg><b data-en="User list">Daftar pengguna</b><p data-en="Roles, number of people per role, names, and what they may change.">Peran, jumlah orang per peran, nama, dan apa yang boleh diubah.</p></li>
+      <li class="s"><svg class="ic"><use href="#i-sheet"/></svg><b data-en="Sample export documents">Contoh dokumen ekspor</b><p data-en="The ones you use now, for each destination country.">Yang dipakai sekarang, untuk tiap negara tujuan.</p></li>
       <li class="s"><svg class="ic"><use href="#i-yes"/></svg><b data-en="One decision maker">Satu pengambil keputusan</b><p data-en="One person on your side.">Satu orang dari pihak Anda.</p></li>
       <li class="warn"><svg class="ic"><use href="#i-lock"/></svg><b data-en="Do not send passwords by chat">Jangan kirim password lewat chat</b><p data-en="Access is given by invitation.">Akses diberikan lewat undangan.</p></li>
     </ul>
@@ -470,7 +511,7 @@
       <tr><td data-en="Product list">Daftar produk</td><td data-en="To fill the catalogue. A SKU is the unique code of each item.">Untuk mengisi katalog. SKU adalah kode unik tiap barang.</td></tr>
       <tr><td data-en="5 to 10 sample orders">5 sampai 10 contoh order</td><td data-en="Real orders show the cases that happen often.">Order asli menunjukkan kasus yang sering terjadi.</td></tr>
       <tr><td data-en="Supplier list">Daftar supplier</td><td data-en="For the supplier choices on the work board.">Untuk pilihan supplier di papan kerja.</td></tr>
-      <tr><td data-en="User list">Daftar pengguna</td><td data-en="To set each person’s access from the start.">Untuk mengatur akses tiap orang sejak awal.</td></tr>
+      <tr><td data-en="User list">Daftar pengguna</td><td data-en="To set access for each role, and choose a monday.com package that is big enough.">Untuk mengatur akses tiap peran, dan memilih paket monday.com yang cukup.</td></tr>
       <tr><td data-en="Sample export documents">Contoh dokumen ekspor</td><td data-en="So the data those documents need is recorded too.">Supaya data yang dibutuhkan dokumen itu ikut dicatat.</td></tr>
       <tr><td data-en="One decision maker">Satu pengambil keputusan</td><td data-en="So questions are answered quickly and there are no two different answers.">Supaya pertanyaan cepat terjawab dan tidak ada dua jawaban berbeda.</td></tr>
     </table>
@@ -490,10 +531,10 @@
         <div class="node s"><b data-en="Within seconds">Hitungan detik</b><p data-en="Needs a small extra app">Perlu aplikasi kecil tambahan</p></div>
       </li>
       <li>
-        <div class="ask"><svg class="ic"><use href="#i-user"/></svg><p><b data-en="Suppliers and QC">Supplier dan QC</b><span data-en="Where do they post updates?">Mengisi kabar di mana?</span></p></div>
-        <div class="node m"><b data-en="monday.com account">Akun monday.com</b><p data-en="Sign in to the work board">Masuk ke papan kerja</p></div>
+        <div class="ask"><svg class="ic"><use href="#i-user"/></svg><p><b data-en="Suppliers and QC">Supplier dan QC</b><span data-en="Where do they post updates? Many people per role.">Mengisi kabar di mana? Tiap peran banyak orang.</span></p></div>
+        <div class="node m"><b data-en="monday.com account">Akun monday.com</b><p data-en="Sign in to the work board. Buyer and price columns are hidden.">Masuk ke papan kerja. Kolom buyer dan harga disembunyikan.</p></div>
         <i data-en="or">atau</i>
-        <div class="node s"><b data-en="Simple phone page">Halaman HP sederhana</b><p data-en="Only an idea, not built yet">Masih ide, belum dibuat</p></div>
+        <div class="node s"><b data-en="Simple phone page">Halaman HP sederhana</b><p data-en="Without buyer and price. Only an idea, not built yet.">Tanpa buyer dan harga. Masih ide, belum dibuat.</p></div>
       </li>
       <li>
         <div class="ask"><svg class="ic"><use href="#i-right"/></svg><p><b data-en="Start">Mulai</b><span data-en="How big at first?">Seberapa besar di awal?</span></p></div>
@@ -505,9 +546,9 @@
     <div class="confirm c3">
       <p class="tag" data-en="We are still checking">Yang masih kami pastikan</p>
       <ul>
-        <li><svg class="ic"><use href="#i-card"/></svg><span data-en="A payment provider for cards from abroad">Penyedia pembayaran untuk kartu dari luar negeri</span></li>
-        <li><svg class="ic"><use href="#i-user"/></svg><span data-en="Guest account rules in monday.com">Aturan akun tamu di monday.com</span></li>
-        <li><svg class="ic"><use href="#i-store"/></svg><span data-en="The Shopify plan you need">Paket Shopify yang dibutuhkan</span></li>
+        <li><svg class="ic"><use href="#i-card"/></svg><span data-en="Cards from abroad: not needed to start, can come later">Kartu dari luar negeri: tidak perlu untuk mulai, bisa menyusul</span></li>
+        <li><svg class="ic"><use href="#i-user"/></svg><span data-en="How to hide buyer and price from suppliers">Cara menyembunyikan buyer dan harga dari supplier</span></li>
+        <li><svg class="ic"><use href="#i-store"/></svg><span data-en="The Shopify plan, because automatic deposits need Plus">Paket Shopify, karena DP otomatis hanya ada di Plus</span></li>
       </ul>
     </div>
   </div>
@@ -515,9 +556,9 @@
     <h4 data-en="What is the difference">Bedanya apa</h4>
     <table class="lab">
       <tr><td data-en="Updates to Shopify">Update ke Shopify</td><td data-en="In the demo, the board is checked every 10 minutes. Updates within seconds need a small app that has to be built and maintained.">Di demo, papan dicek tiap 10 menit. Update dalam hitungan detik perlu aplikasi kecil yang dibuat dan dirawat.</td></tr>
-      <tr><td data-en="Suppliers and QC">Supplier dan QC</td><td data-en="monday.com accounts can be used today. A phone page has to be designed and built first.">Akun monday.com sudah bisa dipakai sekarang. Halaman HP perlu dirancang dan dibuat dulu.</td></tr>
+      <tr><td data-en="Suppliers and QC">Supplier dan QC</td><td data-en="monday.com accounts can be used today. Outsiders can join as guests, and the Pro plan has no limit on guests. A phone page has to be designed and built first.">Akun monday.com sudah bisa dipakai sekarang. Orang luar bisa masuk sebagai tamu, dan di paket Pro jumlah tamu tidak dibatasi. Halaman HP perlu dirancang dan dibuat dulu.</td></tr>
       <tr><td data-en="Start">Mulai</td><td data-en="One supplier means less changes at first. Everyone at once means moving only one time.">Satu supplier berarti lebih sedikit yang berubah di awal. Semua sekaligus berarti hanya satu kali pindah.</td></tr>
-      <tr><td data-en="Still checking">Masih kami pastikan</td><td data-en="These three are not certain yet. They depend on your answers about the company, the currency and the number of users.">Tiga hal ini belum pasti. Hasilnya tergantung jawaban Anda tentang badan usaha, mata uang, dan jumlah pengguna.</td></tr>
+      <tr><td data-en="Still checking">Masih kami pastikan</td><td data-en="Payment can be received in USD and the deposit comes by bank transfer, so a card provider is not needed to start. The other two depend on how the deposit is recorded and the number of people per role.">Pembayaran bisa diterima dalam USD dan DP lewat transfer bank, jadi penyedia kartu tidak menjadi syarat untuk mulai. Dua hal lain tergantung cara DP dicatat dan jumlah orang per peran.</td></tr>
     </table>
   </div>
   <span class="num"></span>
@@ -525,27 +566,45 @@
 
 <!-- 22 -->
 <section class="slide">
-  <header class="head"><h2 data-en="The next step starts with your answers">Langkah berikutnya dimulai dari jawaban Anda</h2><button class="more" type="button">Detail</button></header>
+  <header class="head"><h2 data-en="Next step: answer the remaining questions">Langkah berikutnya: jawab sisa pertanyaan</h2><button class="more" type="button">Detail</button></header>
   <div class="body sp">
-    <ol class="stages steps6"><li><span class="pic s"><svg class="ic"><use href="#i-ask"/></svg><i class="n">1</i></span><b data-en="Answer 5 questions">Jawab 5 pertanyaan</b><small data-en="You">Anda</small></li><li><span class="pic s"><svg class="ic"><use href="#i-send"/></svg><i class="n">2</i></span><b data-en="Send sample data">Kirim contoh data</b><small data-en="You">Anda</small></li><li><span class="pic f"><svg class="ic"><use href="#i-pen"/></svg><i class="n">3</i></span><b data-en="Choose the first version">Pilih isi versi pertama</b><small data-en="Together">Bersama</small></li><li><span class="pic f"><svg class="ic"><use href="#i-hand"/></svg><i class="n">4</i></span><b data-en="Agree on scope, cost and time">Sepakati lingkup, biaya, waktu</b><small data-en="Together">Bersama</small></li><li><span class="pic m"><svg class="ic"><use href="#i-store"/></svg><i class="n">5</i></span><b data-en="Set up store and board">Siapkan toko dan papan</b><small data-en="Us">Kami</small></li><li><span class="pic f"><svg class="ic"><use href="#i-test"/></svg><i class="n">6</i></span><b data-en="Trial with one supplier">Uji coba satu supplier</b><small data-en="Together">Bersama</small></li></ol>
+    <ol class="stages steps7"><li><span class="pic s done"><svg class="ic"><use href="#i-yes"/></svg><i class="n">1</i></span><b data-en="Answer 5 questions">Jawab 5 pertanyaan</b><small data-en="Done">Selesai</small></li><li><span class="pic s now"><svg class="ic"><use href="#i-ask"/></svg><i class="n">2</i></span><b data-en="Answer the remaining questions">Jawab sisa pertanyaan</b><small data-en="You, now">Anda, sekarang</small></li><li><span class="pic s"><svg class="ic"><use href="#i-send"/></svg><i class="n">3</i></span><b data-en="Send sample data">Kirim contoh data</b><small data-en="You">Anda</small></li><li><span class="pic f"><svg class="ic"><use href="#i-pen"/></svg><i class="n">4</i></span><b data-en="Choose the first version">Pilih isi versi pertama</b><small data-en="Together">Bersama</small></li><li><span class="pic f"><svg class="ic"><use href="#i-hand"/></svg><i class="n">5</i></span><b data-en="Agree on scope, cost and time">Sepakati lingkup, biaya, waktu</b><small data-en="Together">Bersama</small></li><li><span class="pic m"><svg class="ic"><use href="#i-store"/></svg><i class="n">6</i></span><b data-en="Set up store and board">Siapkan toko dan papan</b><small data-en="Us">Kami</small></li><li><span class="pic f"><svg class="ic"><use href="#i-test"/></svg><i class="n">7</i></span><b data-en="Trial with one supplier">Uji coba satu supplier</b><small data-en="Together">Bersama</small></li></ol>
     <div class="talk">
-      <h3 data-en="What we would like to hear today">Yang ingin kami dengar hari ini</h3>
+      <h3 data-en="The 5 most important open questions">5 pertanyaan terpenting yang masih terbuka</h3>
       <ul>
-        <li><svg class="ic"><use href="#i-clock"/></svg><span data-en="How many hours a week does your team spend copying order data?">Berapa jam seminggu tim Anda menyalin data order?</span></li>
-        <li><svg class="ic"><use href="#i-no"/></svg><span data-en="Which part goes wrong most often?">Bagian mana yang paling sering salah?</span></li>
-        <li><svg class="ic"><use href="#i-flow"/></svg><span data-en="Which step takes the most time today?">Langkah mana yang paling banyak memakan waktu?</span></li>
-        <li><svg class="ic"><use href="#i-test"/></svg><span data-en="What must the first version have?">Apa yang harus ada di versi pertama?</span></li>
+        <li><svg class="ic"><use href="#i-hand"/></svg><span data-en="Deposit: when 30% or 50%? When is the balance due?">DP: kapan 30% atau 50%? Kapan pelunasannya?</span></li>
+        <li><svg class="ic"><use href="#i-globe"/></svg><span data-en="In which country is the business registered?">Badan usaha terdaftar di negara mana?</span></li>
+        <li><svg class="ic"><use href="#i-user"/></svg><span data-en="How many people in each role?">Berapa orang di tiap peran?</span></li>
+        <li><svg class="ic"><use href="#i-chair"/></svg><span data-en="Minimum order: how much, per product or per order?">Minimum order: berapa, per produk atau per order?</span></li>
+        <li><svg class="ic"><use href="#i-pen"/></svg><span data-en="Until which stage may the buyer change or cancel the order?">Sampai tahap mana buyer boleh mengubah atau membatalkan order?</span></li>
       </ul>
     </div>
   </div>
   <div class="detail" hidden>
-    <h4 data-en="Why we ask">Kenapa kami tanya</h4>
+    <h4 data-en="Why these five first">Kenapa lima ini dulu</h4>
     <table class="lab">
-      <tr><td data-en="Copying hours">Jam menyalin</td><td data-en="So we can compare later how much time is really saved.">Supaya nanti bisa dibandingkan: berapa waktu yang benar-benar dihemat.</td></tr>
-      <tr><td data-en="Common mistakes">Sering salah</td><td data-en="That part should be fixed first.">Bagian itu yang sebaiknya dibereskan dulu.</td></tr>
-      <tr><td data-en="Slowest step">Paling lama</td><td data-en="It may not be the same as the part that goes wrong.">Belum tentu sama dengan bagian yang sering salah.</td></tr>
-      <tr><td data-en="First version">Versi pertama</td><td data-en="So what is built first is what helps you most.">Supaya yang dibuat dulu adalah yang paling berguna untuk Anda.</td></tr>
+      <tr><td data-en="Deposit">DP</td><td data-en="Decides when production may start and when goods may ship.">Menentukan kapan produksi boleh mulai dan kapan barang boleh dikirim.</td></tr>
+      <tr><td data-en="Business country">Negara badan usaha</td><td data-en="Affects the Shopify plan price and payment options.">Memengaruhi harga paket Shopify dan pilihan pembayaran.</td></tr>
+      <tr><td data-en="People per role">Orang per peran</td><td data-en="Decides the monday.com package on slide 14.">Menentukan paket monday.com di slide 14.</td></tr>
+      <tr><td>Minimum order</td><td data-en="So orders that are too small are stopped before they are created.">Supaya order yang terlalu kecil ditahan sebelum dibuat.</td></tr>
+      <tr><td data-en="Change or cancel">Ubah atau batal</td><td data-en="So there are no surprise costs after production starts.">Supaya tidak ada biaya kejutan setelah produksi mulai.</td></tr>
     </table>
+    <h4 data-en="Also still open">Yang lain masih terbuka</h4>
+    <ul>
+      <li data-en="Rough orders a month, items per order, and start date (slide 15)">Kisaran order per bulan, barang per order, dan tanggal mulai (slide 15)</li>
+      <li data-en="Who enters orders from outside the store (slide 16)">Siapa yang memasukkan order dari luar toko (slide 16)</li>
+      <li data-en="Other suppliers’ orders, and who sees the purchase price (slide 17)">Order supplier lain, dan siapa yang melihat harga beli (slide 17)</li>
+      <li data-en="Shipping before the buyer replies, and the limit in days (slide 18)">Kirim sebelum buyer membalas, dan batas harinya (slide 18)</li>
+      <li data-en="Document list per destination country (slide 19)">Daftar dokumen per negara tujuan (slide 19)</li>
+      <li data-en="The three choices on slide 21">Tiga pilihan di slide 21</li>
+    </ul>
+    <h4 data-en="If you have time, we would also like to know">Kalau sempat, kami juga ingin tahu</h4>
+    <ul>
+      <li data-en="How many hours a week go into copying order data?">Berapa jam seminggu untuk menyalin data order?</li>
+      <li data-en="Which part goes wrong most often?">Bagian mana yang paling sering salah?</li>
+      <li data-en="Which step takes the longest?">Langkah mana yang paling lama?</li>
+      <li data-en="What must the first version have?">Apa yang harus ada di versi pertama?</li>
+    </ul>
   </div>
   <span class="num"></span>
 </section>
